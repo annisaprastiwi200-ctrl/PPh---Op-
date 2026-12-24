@@ -4,9 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hitung PPh OP</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Hitung PPh Orang Pribadi</h1>
-<p>Halo, ini aplikasi pertamaku!</p>
+<h1>Hitung PPh Karyawan</h1>
+<label>Gaji bruto setahun</label>
+<input id="bruto" type="number">
+<label>Status</label>
+<select id="status">
+<option value="54000000">TK/0</option>
+<option value="58500000">TK/1 atau K/0</option>
+<option value="63000000">TK/2 atau K/1</option>
+<option value="67500000">TK/3 atau K/2</option>
+<option value="72000000">K/3</option>
+</select>
+<button onclick="hitung()">Hitung</button>
+<h2 id="hasil"></h2>
+<script src="script.js"></script>
 </body>
 </html>
